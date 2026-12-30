@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Marelle mark. Redrawn from the former scripts/make-icons.py (marelle_symbol, scale 1.0):
+       ring centre 512, radius 307.2, stroke 76.75, round caps; angles clockwise from 3 o'clock.
+       Track #534C6F = lavender 35% over dusk #1D1A2B, pre-mixed (opaque). -->
+  <circle cx="512" cy="512" r="307.2" fill="none" stroke="#534C6F" stroke-width="76.75"/>
+  <!-- period: -90deg to -30deg -->
+  <path d="M512 204.8 A307.2 307.2 0 0 1 778.044 358.4" fill="none" stroke="#D9684F" stroke-width="76.75" stroke-linecap="round"/>
+  <!-- fertile stretch: 60deg to 150deg -->
+  <path d="M665.6 778.044 A307.2 307.2 0 0 1 245.956 665.6" fill="none" stroke="#B7A8EC" stroke-width="76.75" stroke-linecap="round"/>
+  <!-- ovulation dot at 105deg: outer radius 72.9125, dusk outline 26.75 drawn inward (stroke, so it stays painted in transparent variants) -->
+  <circle cx="432.491" cy="808.732" r="59.5375" fill="#2A9886" stroke="#1D1A2B" stroke-width="26.75"/>
+</svg>
